@@ -16,6 +16,3 @@ A hands-on IT support and automation lab using **PowerShell** and the **Jira Clo
 * **Base64 vs. Encryption:** Base64 encoding (`[Convert]::ToBase64String(...)`) formats credentials for the HTTP Basic Auth header—it is **encoding, not encryption**, and can be decoded back to plain text.
 * **No Hardcoded Secrets:** API tokens and encoded auth headers are never hardcoded in scripts or committed to source control.
 * **Runtime & Local Protection:** Tokens are read at runtime (`Read-Host -AsSecureString` / zeroed `BSTR` or environment variables) or protected locally on Windows via DPAPI (`ConvertFrom-SecureString` / `ConvertTo-SecureString`).
-
-## Core PowerShell Workflow
-
